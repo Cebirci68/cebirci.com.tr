@@ -1,6 +1,6 @@
 {
   "version": "6.15",
-  "message": "Güncelleme altyapısı yenilendi ve kararlılık iyileştirmeleri yapıldı.",
+  "message": "Makas ile kopyalanan içeriğin farklı sayfalara yapışırılabilmesi sağlandı.Güncelleme altyapısı yenilendi ve kararlılık iyileştirmeleri yapıldı.",
   "downloadAndroid": "https://github.com/Cebirci68/cebirci.com.tr/releases/download/cebirci-kalem/Cebirci_Kalem.apk",
   "downloadPardus": "https://github.com/Cebirci68/cebirci.com.tr/releases/download/cebirci-kalem/Cebirci_Kalem_PARDUS.AppImage",
   "downloadWindows": "https://github.com/Cebirci68/cebirci.com.tr/releases/download/cebirci-kalem/Cebirci_Kalem_Windows.zip",
