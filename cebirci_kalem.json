@@ -1,8 +1,8 @@
 {
-  "version": "6.15",
-  "message": "Güncelleme altyapısı yenilendi ve kararlılık iyileştirmeleri yapıldı.",
+  "version": "6.16",
+  "message": "Kaydetme ile ilgili sorunlar giderildi.",
   "downloadAndroid": "https://github.com/Cebirci68/cebirci.com.tr/releases/download/cebirci-kalem/Cebirci_Kalem.apk",
   "downloadPardus": "https://github.com/Cebirci68/cebirci.com.tr/releases/download/cebirci-kalem/Cebirci_Kalem_PARDUS.AppImage",
   "downloadWindows": "https://github.com/Cebirci68/cebirci.com.tr/releases/download/cebirci-kalem/Cebirci_Kalem_Windows.zip",
-  "updatedAt": "2026-12-22T15:58:02Z"
+  "updatedAt": "2026-12-22T16:23:56Z"
 }
